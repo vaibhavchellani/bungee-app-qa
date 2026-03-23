@@ -1,0 +1,5 @@
+node_modules/
+test-results/
+playwright-report/
+bungee-qa-report.zip
+.DS_Store
